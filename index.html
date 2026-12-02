@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alok Singh | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Alok Singh</h1>
+    <p>Aspiring Web Developer</p>
+    <button id="theme-toggle" class="theme-btn" type="button">Dark mode</button>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><rect width='140' height='140' fill='%231f3a5f'/><text x='70' y='88' font-size='60' text-anchor='middle' fill='white' font-family='Arial'>AS</text></svg>"
+           alt="Profile picture showing the initials AS on a dark blue background" width="140" height="140">
+      <div>
+        <h2>About Me</h2>
+        <p>Hi! I am a student learning web development. I enjoy turning ideas into clean, accessible web pages using HTML, CSS and a little JavaScript. This page is my first portfolio project.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript (basics)</li>
+        <li>Git &amp; GitHub</li>
+        <li>VS Code</li>
+        <li>Responsive Design</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='160'><rect width='300' height='160' fill='%232e7d6b'/><text x='150' y='90' font-size='22' text-anchor='middle' fill='white' font-family='Arial'>Recipe Blog</text></svg>"
+               alt="Green banner reading Recipe Blog">
+          <h3>Recipe Blog</h3>
+          <p>A multi-page static site sharing family recipes using semantic HTML.</p>
+        </article>
+        <article>
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='160'><rect width='300' height='160' fill='%23c0562f'/><text x='150' y='90' font-size='22' text-anchor='middle' fill='white' font-family='Arial'>To-Do App</text></svg>"
+               alt="Orange banner reading To-Do App">
+          <h3>To-Do App</h3>
+          <p>A simple task list that lets users add, tick off and delete tasks.</p>
+        </article>
+        <article>
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='160'><rect width='300' height='160' fill='%236a4c93'/><text x='150' y='90' font-size='22' text-anchor='middle' fill='white' font-family='Arial'>Weather Page</text></svg>"
+               alt="Purple banner reading Weather Page">
+          <h3>Weather Page</h3>
+          <p>A responsive layout showing a five-day forecast in card form.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <p id="email-error" class="error" role="alert"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="form-status" class="success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alok Singh. Built with HTML.</p>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Back to top">&uarr; Top</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
